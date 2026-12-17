@@ -1,8 +1,8 @@
 # Soupiska pro ukazka.py: odevzdávaná síť proti našim ostatním agentům. Modely jsou ve students/saves/.
 agents:
-  - team: blesk_mcqueen
-    agent: MozekSit
-    save: sit_1000.npz
+  - team: skoda_octavia
+    agent: skoda_octavia
+    save: Skoda_Octavia.npz
   - team: Sit_opatrna
     agent: MozekSit
     save: sit_1000_bezpecna.npz

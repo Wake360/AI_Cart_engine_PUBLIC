@@ -24,7 +24,7 @@ from core.AgentRegistry import AgentRegistry
 from scenes.SceneManager import SceneManager
 from scenes.BenchmarkScene import BenchmarkScene
 
-# Soupiska students/ukazka.yaml: odevzdávaná síť (tým blesk_mcqueen), síť před laděním, agent s trasou zpaměti,
+# Soupiska students/ukazka.yaml: odevzdávaná síť (tým skoda_octavia), síť před laděním, agent s trasou zpaměti,
 # náhodný les a lineární mozek. Soupiska dává každé dvojici jméno týmu, proto v ní může být dvakrát MozekSit.
 VSICHNI = "ukazka.yaml"
 

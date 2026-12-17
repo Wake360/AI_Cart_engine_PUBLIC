@@ -1,0 +1,20 @@
+# Soupiska: rychlá síť (b) proti odevzdané síti, bezpečné síti a ostatním agentům.
+agents:
+  - team: rychla_b
+    agent: MozekSit
+    save: sit_rychla_b.npz
+  - team: bezpecna
+    agent: MozekSit
+    save: sit_1000_bezpecna.npz
+  - team: blesk_mcqueen
+    agent: MozekSit
+    save: sit_1000.npz
+  - team: Trasa_zpameti
+    agent: MozekTrasa
+    save: vitez.npz
+  - team: Nahodny_les
+    agent: MozekLes
+    save: les_orakl2.npz
+  - team: Linearni_mozek
+    agent: MujMozek
+    save: mm_h1.npz
