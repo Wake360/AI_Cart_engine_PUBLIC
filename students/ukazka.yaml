@@ -3,6 +3,9 @@ agents:
   - team: blesk_mcqueen
     agent: MozekSit
     save: sit_1000.npz
+  - team: Sit_opatrna
+    agent: MozekSit
+    save: sit_1000_bezpecna.npz
   - team: Sit_pred_ladenim
     agent: MozekSit
     save: sit_final.npz
