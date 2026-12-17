@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T12:52:49+00:00",
+  "title": "Design System: AI Cart, team presentation sheets",
+  "extensions": {
+    "colorMeta": {
+      "best-purple": {
+        "role": "primary",
+        "displayName": "Best-Lap Purple",
+        "canonical": "#7B1FA2",
+        "tonalRamp": [
+          "#2d1537",
+          "#561671",
+          "#7b1fa2",
+          "#a028d3",
+          "#b657df",
+          "#cb88e8",
+          "#ddc2e8",
+          "#f4edf7"
+        ]
+      },
+      "finished-green": {
+        "role": "secondary",
+        "displayName": "Finished Green",
+        "canonical": "#14803C",
+        "tonalRamp": [
+          "#143822",
+          "#127537",
+          "#1aa74e",
+          "#22d966",
+          "#52e488",
+          "#84ecab",
+          "#c1e9d0",
+          "#edf7f1"
+        ]
+      },
+      "caution-yellow": {
+        "role": "tertiary",
+        "displayName": "Caution Yellow",
+        "canonical": "#F2C200",
+        "tonalRamp": [
+          "#3f350d",
+          "#876c00",
+          "#c19b00",
+          "#fbca00",
+          "#ffd737",
+          "#ffe371",
+          "#f1e6b9",
+          "#f9f6eb"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#111111",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      },
+      "soft-ink": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#474747",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      },
+      "grid-grey": {
+        "role": "neutral",
+        "displayName": "Grid Grey",
+        "canonical": "#7A7A7A",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Cover title, paper on purple."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Title of a content slide; a full statement."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "One key line on a slide, such as the model formula."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Numbers in mark cells and result-list rows."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Row values and sentences."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Table column heads and the head above a sheet."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Rail cells, figure captions and method notes."
+      },
+      "footer": {
+        "displayName": "Footer",
+        "purpose": "Footer line, slide number, smallest figure labels."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Rail",
+      "kind": "nav",
+      "refersTo": "rail-cell",
+      "description": "Row of section cells at a fixed height on every page; the current cell is struck solid.",
+      "html": "<div class=\"ds-rail\"><div>Úvod</div><div>Úloha</div><div>Model</div><div>Trénink</div><div class=\"ds-rail-on\">Výsledky</div><div>Odolnost</div></div>",
+      "css": ".ds-rail { display: grid; grid-template-columns: repeat(6, 1fr); border: 0.75pt solid #111; height: 0.34in; font-family: Arial, Helvetica, sans-serif; color: #111; background: #fff; } .ds-rail div { font-size: 11pt; display: flex; align-items: center; justify-content: center; border-left: 0.75pt solid #111; white-space: nowrap; } .ds-rail div:first-child { border-left: 0; } .ds-rail .ds-rail-on { background: #111; color: #fff; font-weight: bold; }"
+    },
+    {
+      "name": "Rail on the purple cover",
+      "kind": "nav",
+      "refersTo": "rail-cell-on-purple",
+      "description": "The rail inverted for the cover slide: paper lines on purple, current cell paper with purple text.",
+      "html": "<div class=\"ds-railp\"><div class=\"ds-railp-on\">Úvod</div><div>Úloha</div><div>Model</div><div>Trénink</div><div>Výsledky</div><div>Odolnost</div></div>",
+      "css": ".ds-railp { display: grid; grid-template-columns: repeat(6, 1fr); border: 0.75pt solid #fff; height: 0.34in; font-family: Arial, Helvetica, sans-serif; color: #fff; background: #7B1FA2; } .ds-railp div { font-size: 11pt; display: flex; align-items: center; justify-content: center; border-left: 0.75pt solid #fff; white-space: nowrap; } .ds-railp div:first-child { border-left: 0; } .ds-railp .ds-railp-on { background: #fff; color: #7B1FA2; font-weight: bold; }"
+    },
+    {
+      "name": "Sheet",
+      "kind": "custom",
+      "refersTo": "sheet-row",
+      "description": "Label and value rows under hairlines; the basic container for facts.",
+      "html": "<div class=\"ds-sheet\"><div class=\"ds-row\"><b>Vstup</b><span>9 vzdáleností ke zdi a rychlost auta</span></div><div class=\"ds-row\"><b>Krok</b><span>45 rozhodnutí za sekundu</span></div><div class=\"ds-row\"><b>Celkem</b><span>176 čísel v souboru o velikosti 2,7 kB</span></div></div>",
+      "css": ".ds-sheet { border-top: 0.75pt solid #111; font-family: Arial, Helvetica, sans-serif; color: #111; background: #fff; } .ds-row { display: grid; grid-template-columns: 1.55in 1fr; min-height: 0.48in; padding-top: 0.11in; border-bottom: 0.75pt solid #111; font-size: 14pt; }"
+    },
+    {
+      "name": "Mark cells",
+      "kind": "chip",
+      "refersTo": "mark-finished",
+      "description": "A filled cell behind one figure. Green: all finished. Yellow: some not finished. Purple: best value. Ink: the submitted item.",
+      "html": "<div class=\"ds-marks\"><span class=\"ds-mark ds-mark-ink\">MozekSit</span><span class=\"ds-mark ds-mark-green\">250</span><span class=\"ds-mark ds-mark-yellow\">237</span><span class=\"ds-mark ds-mark-purple\">24,9 s</span></div>",
+      "css": ".ds-marks { display: flex; gap: 0.15in; font-family: Arial, Helvetica, sans-serif; } .ds-mark { display: flex; align-items: center; justify-content: flex-end; width: 1.2in; height: 0.38in; padding: 0 0.1in; font-size: 16pt; font-weight: bold; } .ds-mark-ink { background: #111; color: #fff; justify-content: flex-start; } .ds-mark-green { background: #14803C; color: #fff; } .ds-mark-yellow { background: #F2C200; color: #111; } .ds-mark-purple { background: #7B1FA2; color: #fff; }"
+    },
+    {
+      "name": "Result cells",
+      "kind": "custom",
+      "refersTo": "result-cell",
+      "description": "Wide cells under heavy rules with a label and one large figure; green when every lap finished.",
+      "html": "<div class=\"ds-results\"><div class=\"ds-res ds-res-green\"><span>Neviděné tratě dojeté</span><b>250 z 250</b></div><div class=\"ds-res\"><span>Průměrný čas na 47 dlaždic</span><b>25,0 s</b></div></div>",
+      "css": ".ds-results { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 0.15in; font-family: Arial, Helvetica, sans-serif; } .ds-res { display: flex; justify-content: space-between; align-items: center; height: 0.5in; padding: 0 0.12in; border-top: 1.5pt solid #111; border-bottom: 1.5pt solid #111; color: #111; background: #fff; } .ds-res span { font-size: 11.5pt; line-height: 1.15; } .ds-res b { font-size: 21pt; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-res-green { background: #14803C; color: #fff; border-color: #14803C; }"
+    },
+    {
+      "name": "Output cells",
+      "kind": "custom",
+      "refersTo": "mark-submitted",
+      "description": "The four commands of the network; the active command (value above 0.5) is struck solid.",
+      "html": "<div class=\"ds-outs\"><div class=\"ds-out\"><span>plyn</span><b>0,45</b></div><div class=\"ds-out\"><span>brzda</span><b>−1,81</b></div><div class=\"ds-out\"><span>vlevo</span><b>−1,14</b></div><div class=\"ds-out ds-out-on\"><span>vpravo</span><b>2,40</b></div></div>",
+      "css": ".ds-outs { border-top: 0.75pt solid #111; width: 2.3in; font-family: Arial, Helvetica, sans-serif; color: #111; background: #fff; } .ds-out { display: flex; justify-content: space-between; align-items: baseline; padding: 0.055in 0.1in; border-bottom: 0.75pt solid #111; font-size: 13pt; } .ds-out b { font-size: 16pt; font-variant-numeric: tabular-nums; } .ds-out-on { background: #111; color: #fff; }"
+    },
+    {
+      "name": "Input cells",
+      "kind": "custom",
+      "refersTo": "sheet-row",
+      "description": "One row of nine sensor readings: angle above in soft ink, distance in tiles below in bold.",
+      "html": "<div class=\"ds-cells\"><div class=\"ds-cell\"><span>−90°</span><b>0,49</b></div><div class=\"ds-cell\"><span>−45°</span><b>1,96</b></div><div class=\"ds-cell\"><span>−20°</span><b>2,60</b></div><div class=\"ds-cell\"><span>−5°</span><b>1,39</b></div><div class=\"ds-cell\"><span>0°</span><b>1,38</b></div><div class=\"ds-cell\"><span>5°</span><b>1,36</b></div><div class=\"ds-cell\"><span>20°</span><b>1,43</b></div><div class=\"ds-cell\"><span>45°</span><b>0,74</b></div><div class=\"ds-cell\"><span>90°</span><b>0,49</b></div></div>",
+      "css": ".ds-cells { display: grid; grid-template-columns: repeat(9, 1fr); border-top: 0.75pt solid #111; border-bottom: 0.75pt solid #111; font-family: Arial, Helvetica, sans-serif; color: #111; background: #fff; } .ds-cell { padding: 0.04in 0.05in; border-left: 0.5pt solid #7a7a7a; text-align: right; } .ds-cell:first-child { border-left: 0; } .ds-cell span { display: block; font-size: 10pt; color: #474747; } .ds-cell b { display: block; font-size: 13pt; font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Výsledková listina z časomíry",
+    "overview": "This system covers the team's presentation artifacts: the six-slide deck `prezentace/MozekSit_trenink_a_technologie.pptx` and the one-page submission sheet `prezentace/Prezentace.pdf`. It does not describe the pygame game UI. Both artifacts look like a sheet that race control prints after a session: white paper, black Arial, hairline rules, and figures set in cells. A claim is a row with a label and a measured value. Nothing is decoration.\n\nThe page is dense and flat. Structure comes from rules and alignment, not from containers. A rail of cells sits at one fixed height at the top of every page and says where the reader is. Colour appears only where a value has a state: best, finished, or caution. The one place where colour is used at page scale is the cover slide, which is one flat purple field.\n\nThe system rejects the usual look of an \"AI\" deck: a dark navy ground, a neon network picture and bullet lists. The network is drawn as a plain ink diagram with its numbers counted.",
+    "keyCharacteristics": [
+      "White paper, ink text, hairline rules. No shadows, no gradients, no rounded corners.",
+      "One face, Arial, so the files open on any computer without font installation.",
+      "Three timing colours with fixed jobs, plus a solid ink strike for the one selected cell.",
+      "Every figure carries its unit and the condition it was measured under.",
+      "Figures are line drawings made from real data, in ink.",
+      "Text is rows and sentences. There are no bullet lists."
+    ],
+    "rules": [
+      {
+        "name": "The State-Only Rule",
+        "body": "A colour on a value means a state: purple is best, green is all finished, yellow is some not finished. A value with no state stays ink on paper. The purple cover field is the one exception, and it happens once per deck.",
+        "section": "colors"
+      },
+      {
+        "name": "The Strike Rule",
+        "body": "The one selected cell in a row of peers is struck solid: ink ground, paper text. In the rail the struck cell is also bold. It marks the current section in the rail, the submitted agent in the result list, the team cell on the submission sheet, and the active command among the four outputs. On the purple cover the strike inverts to a paper ground with purple text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Unit Rule",
+        "body": "A number never stands alone. It carries its unit and its condition: \"250 z 250\", \"25,0 s\", \"auto širší o 2 px na každou stranu\". A non-breaking space joins the number to its unit. Decimals use the Czech comma, and negative numbers use a true minus sign.",
+        "section": "typography"
+      },
+      {
+        "name": "The Statement Rule",
+        "body": "The title of a content slide is a full statement that the slide then proves, for example \"Auto čte 9 vzdáleností a dává 4 povely\". It is not a topic word.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-List Rule",
+        "body": "There are no bullet lists. Parallel items become rows of a sheet with a bold label and a value.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "Nothing rises off the page. If an item must stand out, strike it solid or give it a mark colour that states its condition.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put the rail at 0.5 in from the top on every page and strike exactly one cell.",
+      "Do give every number its unit and its condition, in the cell or in the column head.",
+      "Do use purple, green and yellow only for their fixed states.",
+      "Do use ink text on yellow and paper text on green, purple and ink.",
+      "Do write the title of a content slide as a full statement.",
+      "Do set parallel facts as sheet rows with a bold label.",
+      "Do draw figures as ink lines from real project data, with labels next to the items they name.",
+      "Do keep Arial for every text so the files open without font installation."
+    ],
+    "donts": [
+      "Don't use a colour for emphasis, decoration or grouping. A coloured cell must mean best, finished or caution.",
+      "Don't flood a page with colour, except the one purple cover.",
+      "Don't add shadows, gradients, rounded corners or boxed panels with their own fill around groups of content. Filled square cells that carry a state are part of the system.",
+      "Don't use photographs, raster pictures, icons or decorative illustration. Line figures drawn from data are part of the system.",
+      "Don't use bullet lists.",
+      "Don't show a figure without its unit, or a result without the condition it was measured under.",
+      "Don't add a second typeface or a font that needs installation."
+    ]
+  }
+}

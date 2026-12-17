@@ -1,0 +1,17 @@
+# Soupiska pro ukazka.py: odevzdávaná síť proti našim ostatním agentům. Modely jsou ve students/saves/.
+agents:
+  - team: blesk_mcqueen
+    agent: MozekSit
+    save: sit_1000.npz
+  - team: Sit_pred_ladenim
+    agent: MozekSit
+    save: sit_final.npz
+  - team: Trasa_zpameti
+    agent: MozekTrasa
+    save: vitez.npz
+  - team: Nahodny_les
+    agent: MozekLes
+    save: les_orakl2.npz
+  - team: Linearni_mozek
+    agent: MujMozek
+    save: mm_h1.npz
